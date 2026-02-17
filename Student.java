@@ -1,5 +1,6 @@
-class Student{
+//This is use case 1
+
+class dev{
 	public static void main(String args[]) {
-		System.out.println("Hi Guys");
+		System.out.println("This is use case 1 branch");
 	}
-}
