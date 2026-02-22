@@ -1,7 +1,5 @@
-//This is use case 1
-
-class dev{
+class main{
 	public static void main(String args[]) {
-		System.out.println("This is develop branch");
+		System.out.println("This is main branch");
 	}
 
