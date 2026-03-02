@@ -29,6 +29,16 @@ class UC7_OOPS_Banner {
                 "*   *",
                 "*****"
         }));
+        
+        patternMap.put('O', new CharacterPattern('O', new String[]{
+                "*****",
+                "*   *",
+                "*   *",
+                "*   *",
+                "*   *",
+                "*   *",
+                "*****"
+        }));
 
         patternMap.put('P', new CharacterPattern('P', new String[]{
                 "*****",
